@@ -1,0 +1,1 @@
+fabrique.cpp : seule la ligne du champ backend differe entre les deux executions ; le reste du code métier est identique.

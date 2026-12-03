@@ -1,0 +1,5 @@
+Ce que l'en-tete annonce :
+
+Fichier source lu : chapitre-10/exo8-le_banc_des_six_trames/banc.cpp
+
+L'en-tete annonce un banc de six trames pour la composition et les couches. Il declare ce qu'il fait (six trames, deux sans rendu, fin de trame appelee a chaque tour) et ce qu'il ne fait pas encore (aucune couche reelle n'est soumise au compositeur ; la structure Couche est declaree mais pas encore utilisee pour le rendu). Il indique aussi son comportement quand il ne sait pas faire : aux trames 3 et 4, il soumet zero couche et affiche un tiret, sans refuser de continuer.

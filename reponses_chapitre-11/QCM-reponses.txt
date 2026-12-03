@@ -1,0 +1,12 @@
+Série 1 - QCM - Lire le vrai backend
+
+1. Parce que sans elle, le programme ne démarre pas.
+2. La variable d'environnement, le loader, la découverte, le simulateur.
+3. Pour éviter une dépendance.
+4. La session, puis le périphérique.
+5. Un périphérique privé d'une extension, et un échec plus loin, sans lien apparent.
+6. Elle y renonce.
+7. Une, à l'initialisation.
+8. Parce qu'une personne qui porte un casque n'a pas de terminal.
+9. Un chemin de code qui détruit ce qui a été créé, remet les champs à leur valeur de départ, et repart.
+10. Un même test, des valeurs égales.

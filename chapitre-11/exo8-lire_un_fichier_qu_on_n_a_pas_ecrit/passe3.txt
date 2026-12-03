@@ -1,0 +1,13 @@
+Ma question : l'index de l'image avance-t-il vraiment seulement quand on rend ?
+
+Le chemin que j'ai suivi :
+
+Fichier source lu : chapitre-10/exo8-le_banc_des_six_trames/banc.cpp
+
+1. J'ai cherche l'endroit où index est declare : ligne 7, initialise a 0.
+2. J'ai suivi la boucle des six trames, lignes 10 a 25.
+3. J'ai verifie que index++ n'est execute que dans le bloc if (dessiner), lignes 18 a 21.
+4. J'ai verifie que les trames 3 et 4 prennent la branche else, lignes 22 a 23, sans toucher a index.
+5. J'ai confirme que la remise a zero se fait aussi uniquement dans le bloc dessiner, lignes 20 a 21.
+
+Conclusion : oui, l'index n'avance que sur une trame rendue ; les trames sautees n'empruntent aucune image de l'anneau.

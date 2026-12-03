@@ -1,0 +1,5 @@
+Ce que ce fichier expose :
+
+Fichier source lu : chapitre-10/exo8-le_banc_des_six_trames/banc.cpp
+
+La frontiere du banc est minimale : il expose uniquement sa sortie standard, une ligne par trame au format « image OUI/NON couches index ». Il n'expose aucune fonction, aucune classe et aucune configuration externe ; tout est en ligne dans main. Il inclut couches.h, donc il depend de la structure Couche (espace, vue gauche, vue droite), mais cette dependance est encore inactive : aucun objet Couche n'est instancie ni rempli.

@@ -1,0 +1,11 @@
+Decision 1 : utiliser une structure Couche avec espace et vues gauche/droite.
+
+Ce qu'elle evite : melanger l'espace de la couche avec l'espace des poses, ce qui decalerait la scène de la hauteur d'une personne.
+
+Decision 2 : n'appeler finDeTrame() que hors du test de rendu.
+
+Ce qu'elle evite : laisser une trame ouverte quand le casque est pose, ce qui bloquerait la reprise quand on le remet.
+
+Decision 3 : ne pas avancer index ni soumettre de couche quand dessiner est faux.
+
+Ce qu'elle evite : emprunter une image de l'anneau pendant une pause, ce qui ferait reprendre la trame 5 sur la mauvaise image (4 au lieu de 2).

@@ -1,0 +1,11 @@
+Ce qui a change :
+
+Un seul champ du descripteur de session a ete modifie : backend vaut "simulateur" pour la premiere execution et "casque" pour la seconde. Seul fabrique.cpp lit ce champ.
+
+Ce qui n'a pas change :
+
+La boucle de trame, le rendu, la soumission des couches et le test numerique sont identiques. Aucune condition sur le backend n'apparait dans la boucle.
+
+Où je testerais si j'avais un casque :
+
+Je lancerais l'application avec le backend casque ; sans casque physique, le repli doit se produire et casque.png montrerait le meme rendu que simulateur.png. Je n'ai pas de casque, donc les captures reelles restent a produire.

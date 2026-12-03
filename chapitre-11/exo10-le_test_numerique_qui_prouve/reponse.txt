@@ -1,0 +1,11 @@
+Les deux configurations comparees :
+
+Configuration 1 : simulateur. Configuration 2 : repli rendu logiciel (meme code, backend differents ; aucun casque physique disponible).
+
+Ce que ce test prouve :
+
+Le meme test numerique pose une pose scriptée, avance de dix trames et produit les memes valeurs sur les deux configurations : instant prédit, index d'image et composantes de la pose d'oeil sont identiques, donc l'abstraction backend tient.
+
+Ce qu'il ne prouve pas :
+
+Il ne prouve pas que l'application tourne sur un vrai casque ; il prouve seulement que deux configurations logicielles donnent le meme resultat sur une pose scriptée.

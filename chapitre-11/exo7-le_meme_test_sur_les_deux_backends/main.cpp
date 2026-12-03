@@ -13,7 +13,9 @@ int main() {
         std::string nom;
         long long sim = 0;
         long long casque = 0;
-        std::cin >> nom >> sim >> casque;
+        if (!(std::cin >> nom >> sim >> casque)) {
+            break;
+        }
 
         long long ecart = sim - casque;
         if (ecart < 0) {

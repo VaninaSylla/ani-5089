@@ -29,7 +29,8 @@ int main() {
 
         economisees += total_1000 - total;
 
-        std::cout << nom << " " << render_w << " " << render_h << " " << total << " " << verdict << '\n';
+        std::cout << nom << " " << render_w << " " << render_h << " "
+                  << total << " " << verdict << '\n';
     }
 
     std::cout << "TIENNENT " << tiennent << '\n';

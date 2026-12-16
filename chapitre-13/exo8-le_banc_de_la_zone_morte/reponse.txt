@@ -1,0 +1,5 @@
+Ce que l'utilisateur sent avec le seuillage :
+Quand il pousse le manche juste au-dessus de la zone morte, la vitesse saute d'un coup au lieu de monter doucement. Le depart fait un a-coup et il est difficile de doser un petit mouvement precis, surtout pour avancer lentement.
+
+Pourquoi je retire la zone morte :
+Je retire la zone morte puis je remets le reste a l'echelle pour que la vitesse reparte vraiment de zero au seuil. Le manche redevient progressif, l'utilisateur garde un controle fin, et le mouvement reste plus confortable sans surprise au demarrage.

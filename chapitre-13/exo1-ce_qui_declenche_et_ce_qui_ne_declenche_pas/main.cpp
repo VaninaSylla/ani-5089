@@ -3,7 +3,9 @@
 
 int main() {
     int n;
-    if (!(std::cin >> n)) return 0;
+    if (!(std::cin >> n)) {
+        return 0;
+    }
 
     long long total = 0;
     int tresForts = 0;

@@ -2,7 +2,9 @@
 #include <string>
 
 static long long isqrt64(long long n) {
-    if (n <= 0) return 0;
+    if (n <= 0) {
+        return 0;
+    }
     long long r = 0;
     long long bit = 1LL << 30;
     while (bit > n) bit >>= 2;
@@ -20,7 +22,9 @@ static long long isqrt64(long long n) {
 
 int main() {
     int n;
-    if (!(std::cin >> n)) return 0;
+    if (!(std::cin >> n)) {
+        return 0;
+    }
 
     int verticaux = 0;
     int utilisables = 0;

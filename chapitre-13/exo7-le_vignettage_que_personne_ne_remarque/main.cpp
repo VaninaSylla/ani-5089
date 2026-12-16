@@ -2,14 +2,18 @@
 
 int main() {
     long long maxi, duree, pas;
-    if (!(std::cin >> maxi >> duree >> pas)) return 0;
+    if (!(std::cin >> maxi >> duree >> pas)) {
+        return 0;
+    }
     int n;
     std::cin >> n;
 
     long long increment = 0;
     if (maxi > 0) {
         increment = maxi * pas / duree;
-        if (increment < 1) increment = 1;
+        if (increment < 1) {
+            increment = 1;
+        }
     }
 
     long long intensite = 0;
@@ -22,15 +26,21 @@ int main() {
 
         if (bouge) {
             intensite += increment;
-            if (intensite > maxi) intensite = maxi;
+            if (intensite > maxi) {
+                intensite = maxi;
+            }
         } else {
             intensite -= increment;
-            if (intensite < 0) intensite = 0;
+            if (intensite < 0) {
+                intensite = 0;
+            }
         }
 
         std::cout << (i + 1) << " " << intensite << '\n';
         if (intensite == maxi) {
-            if (plein == 0) plein = i + 1;
+            if (plein == 0) {
+                plein = i + 1;
+            }
             pleines++;
         }
     }

@@ -7,7 +7,9 @@ static long long abs64(long long v) {
 
 int main() {
     long long cran, seuil;
-    if (!(std::cin >> cran >> seuil)) return 0;
+    if (!(std::cin >> cran >> seuil)) {
+        return 0;
+    }
     int n;
     std::cin >> n;
 
@@ -34,8 +36,12 @@ int main() {
         }
 
         cumul += pivot;
-        if (pivot != 0) crans++;
-        if (abs64(axe) >= seuil) sansArmement++;
+        if (pivot != 0) {
+            crans++;
+        }
+        if (abs64(axe) >= seuil) {
+            sansArmement++;
+        }
 
         std::cout << (i + 1) << " " << axe << " " << pivot << " " << cumul << '\n';
     }

@@ -2,7 +2,9 @@
 
 int main() {
     long long vitesse, defaut;
-    if (!(std::cin >> vitesse >> defaut)) return 0;
+    if (!(std::cin >> vitesse >> defaut)) {
+        return 0;
+    }
     int n;
     std::cin >> n;
 

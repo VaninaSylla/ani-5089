@@ -7,7 +7,9 @@ static long long abs64(long long v) {
 
 int main() {
     long long zone, maximum;
-    if (!(std::cin >> zone >> maximum)) return 0;
+    if (!(std::cin >> zone >> maximum)) {
+        return 0;
+    }
     int n;
     std::cin >> n;
 
@@ -41,7 +43,9 @@ int main() {
 
         std::cout << seuillee << " " << retiree << '\n';
         long long diff = seuillee - retiree;
-        if (diff < 0) diff = -diff;
+        if (diff < 0) {
+            diff = -diff;
+        }
         ecartTotal += diff;
     }
 

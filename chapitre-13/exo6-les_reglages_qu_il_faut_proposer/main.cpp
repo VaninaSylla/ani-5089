@@ -3,7 +3,9 @@
 
 int main() {
     int n;
-    if (!(std::cin >> n)) return 0;
+    if (!(std::cin >> n)) {
+        return 0;
+    }
 
     int accessibles = 0;
 
@@ -28,7 +30,9 @@ int main() {
         }
 
         std::cout << nom << " " << verdict << '\n';
-        if (verdict == "ACCESSIBLE") accessibles++;
+        if (verdict == "ACCESSIBLE") {
+            accessibles++;
+        }
     }
 
     std::cout << "ACCESSIBLES " << accessibles << '\n';

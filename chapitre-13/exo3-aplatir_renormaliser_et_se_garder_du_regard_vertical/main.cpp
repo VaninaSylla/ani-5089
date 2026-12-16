@@ -7,7 +7,9 @@ static long long isqrt64(long long n) {
     }
     long long r = 0;
     long long bit = 1LL << 30;
-    while (bit > n) bit >>= 2;
+    while (bit > n) {
+        bit >>= 2;
+    }
     while (bit != 0) {
         if (n >= r + bit) {
             n -= r + bit;

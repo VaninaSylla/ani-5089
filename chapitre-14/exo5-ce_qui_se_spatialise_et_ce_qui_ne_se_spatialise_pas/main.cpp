@@ -17,7 +17,9 @@ int main() {
         int portee = 0;
         std::cin >> son >> spatialise >> portee;
 
-        bool doitEtreSpatialise = (son == "PORTE_QUI_GRINCE" || son == "PAS_DANS_LE_COULOIR" || son == "PLUIE");
+        bool doitEtreSpatialise = (son == "PORTE_QUI_GRINCE"
+                                   || son == "PAS_DANS_LE_COULOIR"
+                                   || son == "PLUIE");
         const char *verdict = "OK";
 
         if (son != "PORTE_QUI_GRINCE" && son != "PAS_DANS_LE_COULOIR" && son != "PLUIE" &&

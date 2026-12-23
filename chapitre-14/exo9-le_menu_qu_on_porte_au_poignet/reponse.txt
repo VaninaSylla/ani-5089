@@ -1,0 +1,11 @@
+Mon seuil de produit scalaire :
+
+0,5. La paume est considérée tournée vers le visage quand le cosinus entre sa normale et le vecteur avant de la tête dépasse ce seuil. En dessous, le menu reste rangé.
+
+Pourquoi j'emploie la pose de visee :
+
+Le rayon de pointage part de la pose de visee de la main droite, jamais de la pose de paume. Un rayon parti de la paume pointe systématiquement à côté de ce que l'utilisateur croit viser ; la visee corrige ce décalage et est dessinée pour qu'on sache où elle pointe.
+
+Ce que j'ai ajoute pour qu'on ne rate pas les boutons :
+
+Des cibles trois à quatre fois plus grandes qu'à l'écran (en angle apparent), un trait de rayon visible, et une vibration très courte au survol de chaque bouton.

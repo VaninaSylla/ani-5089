@@ -1,0 +1,12 @@
+Ma hauteur de lettre :
+
+Calculee avec la regle distance / 57 : 13 mm a 75 cm, 26 mm a 1,50 m, 52 mm a 3 m.
+Le panneau contient moins de cent caracteres et est ancré au monde, pose à 75 cm de l'oeil.
+
+A quelle distance ca cesse d'etre lisible :
+
+A 3 metres avec 52 mm de hauteur de lettre, le texte reste juste lisible. Au-dela, la meme hauteur tomberait sous le seuil d'environ un degre angulaire et le texte deviendrait illisible sans rapprocher le panneau ou agrandir les lettres.
+
+Ce que j'ai supprime du texte :
+
+Toutes les informations secondaires, les repetitions et les explications longues. Un panneau de realite virtuelle n'affiche que l'essentiel : une vingtaine de mots au lieu des centaines qu'un ecran de bureau pourrait porter.

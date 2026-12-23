@@ -1,0 +1,11 @@
+Ce qui se passe a 90 et a 270 degres :
+
+A 90 degres, la tête regarde la source : les deux oreilles reçoivent un gain équilibré (700/700). À 270 degres, la tête regarde dans la direction opposée mais la source est directement derrière ; les deux oreilles reçoivent à nouveau le même gain (700/700). À ces deux positions, il n'y a pas de différenciation latérale : le son semble venir de devant ou de derrière sans qu'on puisse distinguer le côté.
+
+Ce que le passe-bas ajoute au volume :
+
+Le volume résulte de l'occlusion à trois rayons multipliée par le gain initial. Quand un mur interpose, seuls un ou deux rayons passent, ce qui atténue progressivement le volume plutôt que de le couper brutalement : le son garde une présence même derrière une porte entrouverte.
+
+Ce que j'entends si j'oublie l'orientation :
+
+Si je ne pose pas l'orientation de l'auditeur (avant ET haut), les huit lignes de panoramique sont identiques. Le son ne tourne pas avec la tête, l'élévation ne fonctionne pas sans le vecteur haut, et le mouvement de la source par rapport à l'auditeur disparaît : le son devient une boucle fixe et plate.

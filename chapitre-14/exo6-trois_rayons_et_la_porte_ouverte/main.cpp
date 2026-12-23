@@ -37,7 +37,8 @@ int main() {
             sauts++;
         }
 
-        std::cout << nom << " " << occlusion << " " << vol << " " << occlusion1 << " " << verdict << '\n';
+        std::cout << nom << " " << occlusion << " " << vol << " "
+                  << occlusion1 << " " << verdict << '\n';
     }
 
     std::cout << "PARTIELS " << partiels << '\n';
